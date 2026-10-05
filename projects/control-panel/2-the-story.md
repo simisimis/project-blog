@@ -1,6 +1,6 @@
 ## Inspiration
 
-Not much of a story here. I visited a friend and saw that he had built a control box for his kid—just a few buttons to turn an IKEA LED strip on and off. As the saying goes: *good artists copy, great artists steal (and call themselves artists).*
+Not much of a story here. I visited a friend and saw that he had built a control box for his kid - just a few buttons to turn an IKEA LED strip on and off. As the saying goes: *good artists copy, great artists steal (and call themselves artists).*
 
 ## Motivation
 
@@ -10,11 +10,11 @@ I decided to pick on a challenge. Like some of my previous projects, this one to
 
 After thinking it through, here’s what I came up with:
 
-- An RGB LED strip going around the bed—white LEDs felt too boring.
+- An RGB LED strip going around the bed - white LEDs felt too boring.
 - A cheap OEM 12V 5A power supply and a Gledopto ESP32-based LED controller with a built-in mic.
 - A control box mounted next to the bunk bed. Since there wasn't much space to secure it, I decided to hang it.
 - An ESP32 DevKit MCU running ESPHome firmware.
-- A rechargeable 18650 battery—because it's for a 4yo (ab)user, and I’m not swapping AAs every day.
+- A rechargeable 18650 battery - because it's for a 4yo (ab)user, and I’m not swapping AAs every day.
 - A USB-C port for charging and power.
 
 ## Shopping List
@@ -32,7 +32,7 @@ After thinking it through, here’s what I came up with:
 ### Control Box Internals
 
 - Arcade buttons (lots of options online and locally)
-- ESP32 MCU (ESPHome supports a wide range—from ESP8266 to newer ones)
+- ESP32 MCU (ESPHome supports a wide range - from ESP8266 to newer ones)
 - 18650 lithium rechargeable battery
 - [USB-C battery charging module](https://www.aliexpress.com/item/1005006114282858.html)
 
@@ -68,7 +68,7 @@ Once printed and assembled, I mounted the battery, charger module, MCU, and butt
 
 ### The Fun Bugs
 
-Naturally, a few issues popped up—mainly hinge design flaws. Some broke easily, others didn’t open smoothly. Hopefully, inspiration will strike before the next build.
+Naturally, a few issues popped up - mainly hinge design flaws. Some broke easily, others didn’t open smoothly. Hopefully, inspiration will strike before the next build.
 
 ### Wiring a Push-to-Light Button
 
@@ -96,10 +96,10 @@ Since ESPHome uses YAML config, I declared pins directly in the config file usin
 
 ### Wi-Fi Delay UX Fix
 
-When the box powers on, it takes a few seconds to connect to Wi-Fi—which is *way* too long for a kid's attention span.  
+When the box powers on, it takes a few seconds to connect to Wi-Fi - which is *way* too long for a kid's attention span.  
 To handle this, I added another LED next to the power switch, wired it to the MCU, and programmed it to light up **only after Wi-Fi connects**. My son now knows to press buttons *only* when that LED is on.
 
 ---
 
-And that’s it. A fun weekend project that mixes electronics, CAD, 3D printing—and gave me a good excuse to catch up on some podcasts.
+And that’s it. A fun weekend project that mixes electronics, CAD, 3D printing - and gave me a good excuse to catch up on some podcasts.
 

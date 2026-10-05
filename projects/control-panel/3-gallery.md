@@ -41,4 +41,4 @@ The final control box mounted next to the bunk bed. Hinges are at the bottom bac
 Side view of the case. USB-C charging port. Hinge design flaws. Wall had to be shaved to allow hinges to open. Front needed supports in the middle when printing as the walls slightly arched in the middle.
 
 ![Final product](./assets/control-box-final.jpg)
-The completed box—ready for some serious 4yo abuse.
+The completed box - ready for some serious 4yo abuse.
