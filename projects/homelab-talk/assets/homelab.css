@@ -1,0 +1,54 @@
+/* @theme homelab */
+@import 'gaia';
+
+@font-face {
+  font-family: 'Comfortaa';
+  font-weight: 300 700;
+  src: url('./assets/Comfortaa-wght.ttf');
+}
+/* Comfortaa for all text; code keeps the gaia monospace font. */
+section {
+  font-family: 'Comfortaa', sans-serif;
+}
+
+section.title,
+section.title h1,
+section.title h2 {
+  font-family: 'Comfortaa', sans-serif;
+  font-weight: 600;
+}
+
+/* Title slide: the last paragraph (the speaker name) sits bottom left, above the footer. */
+section.title p:last-of-type {
+  position: absolute;
+  left: 25px;
+  bottom: 80px;
+  margin: 0;
+  text-align: left;
+}
+
+section.low    { padding-top: 200px; }
+section.middle { justify-content: center; }
+section.gif-up img { margin-top: -80px; }
+
+section.small { font-size: 28px; }
+
+   /* Code: light background, dark text (inverts gaia's default). */
+   section pre {
+     background: #ffffff;
+     border: 1px solid #d8cfb4;
+   }
+   section pre code { color: var(--color-foreground); }
+   section :not(pre) > code {
+     background: #ffffff;
+     color: var(--color-foreground);
+     border: 1px solid #d8cfb4;
+   }
+   section .hljs-comment, section .hljs-quote { color: #8a8a8a; }
+   section .hljs-keyword, section .hljs-selector-tag, section .hljs-type { color: #c2410c; }
+   section .hljs-string { color: #2f7d32; }
+   section .hljs-attr, section .hljs-attribute { color: #8a5a00; }
+   section .hljs-number, section .hljs-bullet, section .hljs-symbol, section .hljs-literal { color: #1864ab; }
+   section .hljs-name, section .hljs-section, section .hljs-tag, section .hljs-title { color: #1c5fb0; }
+   section .hljs-params, section .hljs-variable, section .hljs-template-variable { color: #1c5fb0; }
+   section .hljs-meta { color: #5c6b7a; }
